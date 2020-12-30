@@ -1,7 +1,7 @@
 
 # Alexa Integration 
 ## Code Setup
-_Server/Controllers/[AlexaSkillController.cs](BlazorTemplate/Server/Controllers/AlexaSkillController.cs)_
+_Server/Controllers/[AlexaSkillController.cs](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/BlazorTemplate/Server/Startup.cs)_
 
 ```csharp
 	  [HttpPost("api/AlexaSkill/Request")]
