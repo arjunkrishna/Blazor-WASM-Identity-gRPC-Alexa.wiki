@@ -74,7 +74,7 @@ _Server/Controllers/[AlexaSkillController.cs](https://github.com/arjunkrishna/Bl
 
 ```
 
-_Server/[Startup.cs](BlazorTemplate/Server/Startup.cs)_
+_Server/[Startup.cs](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/BlazorTemplate/Server/Startup.cs)_
 
 changed made in StartUp.cs
 ```csharp
@@ -142,25 +142,25 @@ changed made in StartUp.cs
 
 ## NGrok Setup
 
-![Download Grok](img/2020-12-21_11-49-35.png)
-![NGrok Token Setup](img/2020-12-21_13-55-45.png)
-![NGROK command](img/2020-12-21_13-54-17.png)
-![NGrok url for forwarding](img/2020-12-21_13-56-31.png)
+![Download Grok](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/2020-12-21_11-49-35.png)
+![NGrok Token Setup](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/2020-12-21_13-55-45.png)
+![NGROK command](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/2020-12-21_13-54-17.png)
+![NGrok url for forwarding](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/2020-12-21_13-56-31.png)
 
 ## Alexa Console Setup
 
-![Alexa Create New Skill](img/2020-12-21_11-45-28.png)
-![Alexa Choose Template](img/2020-12-21_11-45-57.png)
-![Skill Builder Checklist](img/2020-12-21_11-46-32.png)
-![Skill Invocation](img/2020-12-21_11-47-33.png)
-![Create Intent](img/2020-12-21_11-48-11.png)
-![Utterances](img/2020-12-21_11-48-43.png)
+![Alexa Create New Skill](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/2020-12-21_11-45-28.png)
+![Alexa Choose Template](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/2020-12-21_11-45-57.png)
+![Skill Builder Checklist](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/2020-12-21_11-46-32.png)
+![Skill Invocation](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/2020-12-21_11-47-33.png)
+![Create Intent](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/2020-12-21_11-48-11.png)
+![Utterances](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/2020-12-21_11-48-43.png)
 
 ```
 Default Region: https://a9afa2d4182f.ngrok.io/api/AlexaSkill/Request
 ```
 
-![Endpoint](img/2020-12-21_11-54-46.png)
+![Endpoint](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/2020-12-21_11-54-46.png)
 
 NGrok url was changed as I had restarted the Ngrok. VendorId is picked from here.
 
@@ -171,14 +171,14 @@ Client ID: AlexaBlazorNews
 Your Secret: AlexaBlazorNewsSecret   (this will be used in the code)
 Your Authentication Scheme: I changed it to Credentials in request body. Still did not work. Need to read more.
 ```
-![Account Linking](img/2020-12-21_12-03-15.png)
+![Account Linking](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/2020-12-21_12-03-15.png)
 
 
 
 ## User Secret Setup
 
 VendorId setup
-![User Secret Setup](img/2020-12-21_12-50-42.png)
+![User Secret Setup](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/2020-12-21_12-50-42.png)
 
 ## Blazor WASM
 
@@ -186,18 +186,18 @@ Run Server Solution File from Visual Studio, NGrok will automatically pick it up
 
 ## Testing
 ### Request
-![Test Development](img/2020-12-21_12-59-07.png)
+![Test Development](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/2020-12-21_12-59-07.png)
 
 ### Acount Linking via Alexa App
 
 Linking Screen in Alexa App on iOS
 
-![Alexa App](img/20201221_210439000_iOS.png)
+![Alexa App](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/20201221_210439000_iOS.png)
 
 Login Screen in the App
 
-![Alexa App Login](img/20201223_153742000_iOS.png)
+![Alexa App Login](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/20201223_153742000_iOS.png)
 
 Alexa Account Linking Successful
 
-![Alexa Linking Successful](img/2020-12-21_16-03-10.png)
+![Alexa Linking Successful](https://github.com/arjunkrishna/Blazor-WASM-Identity-gRPC-Alexa/blob/Main/img/2020-12-21_16-03-10.png)
